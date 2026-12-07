@@ -15,3 +15,13 @@ Hub0 и Hub1 соединены кабелем и образуют один се
 ![Топология RIPv2](rip.png)
 
 [Проект Cisco Packet Tracer](../../projects/rip.pkt) · [Проверка связи](../lesson_09/README.md)
+
+## Учебный пример — Cisco Packet Tracer
+
+Схема для статической маршрутизации.
+
+![Схема для статической маршрутизации](../../projects/screenshots/static.png)
+
+Соединения сети для RIPv2.
+
+![Соединения сети для RIPv2](../../projects/screenshots/rip.png)
